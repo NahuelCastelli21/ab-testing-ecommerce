@@ -1,0 +1,742 @@
+{
+  "seed": 2026,
+  "exp1": {
+    "key": "exp1",
+    "short": "Test 1",
+    "name": "Sello de envío gratis y garantía en la ficha de producto",
+    "hypothesis": "Si mostramos el envío gratis y la garantía en la ficha de producto, baja la desconfianza del visitante y sube la tasa de conversión.",
+    "n": {
+      "control": 24174,
+      "variant": 23826
+    },
+    "srm": {
+      "chi2": 2.523,
+      "p_value": 0.11219695322000857,
+      "ok": true
+    },
+    "primary": {
+      "metric": {
+        "key": "conversion",
+        "label": "Tasa de conversión",
+        "column": "converted",
+        "kind": "binary",
+        "unit": "pp",
+        "only_buyers": false
+      },
+      "mean_control": 0.0323074377430297,
+      "mean_variant": 0.03823554100562411,
+      "diff": 0.0059281032625944086,
+      "se": 0.0016842502908649003,
+      "ci_low": 0.0026270333515480936,
+      "ci_high": 0.009229173173640724,
+      "p_value": 0.00042937097804917316,
+      "stat": 3.5213404434323423,
+      "n_control": 24174,
+      "n_variant": 23826,
+      "rel_lift": 0.18349035629956112,
+      "rel_low": 0.08131357777250142,
+      "rel_high": 0.2856671348266208
+    },
+    "guardrail": {
+      "metric": {
+        "key": "aov",
+        "label": "Ticket promedio (compradores)",
+        "column": "revenue",
+        "kind": "mean",
+        "unit": "usd",
+        "only_buyers": true
+      },
+      "margin": 2.0,
+      "ok": true,
+      "conclusive": false,
+      "mean_control": 52.99439180537772,
+      "mean_variant": 53.28318331503842,
+      "diff": 0.28879150966070455,
+      "se": 1.5631672041684284,
+      "ci_low": -2.7772181665855102,
+      "ci_high": 3.3548011859069193,
+      "p_value": 0.8534497460103864,
+      "stat": 0.1847476769539414,
+      "n_control": 781,
+      "n_variant": 911,
+      "rel_lift": 0.00544947304464392,
+      "rel_low": -0.05240588809443957,
+      "rel_high": 0.06330483418372741
+    },
+    "secondary": [
+      {
+        "metric": {
+          "key": "rpu",
+          "label": "Ingreso por visitante",
+          "column": "revenue",
+          "kind": "mean",
+          "unit": "usd",
+          "only_buyers": false
+        },
+        "mean_control": 1.7121130139819642,
+        "mean_variant": 2.0373113405523378,
+        "diff": 0.3251983265703735,
+        "se": 0.10500303820902447,
+        "ci_low": 0.1193909154569748,
+        "ci_high": 0.5310057376837722,
+        "p_value": 0.0019557899582655423,
+        "stat": 3.0970373059398235,
+        "n_control": 24174,
+        "n_variant": 23826,
+        "rel_lift": 0.18993975509481129,
+        "rel_low": 0.06973308098353868,
+        "rel_high": 0.31014642920608393
+      }
+    ],
+    "segments": [
+      {
+        "dim": "device",
+        "level": "mobile",
+        "label": "Mobile",
+        "mean_control": 0.02848,
+        "mean_variant": 0.03657201725581096,
+        "diff": 0.008092017255810963,
+        "se": 0.0020098421530050587,
+        "ci_low": 0.0041527990213106065,
+        "ci_high": 0.012031235490311319,
+        "p_value": 5.6587122347488605e-05,
+        "stat": 4.026608548412197,
+        "n_control": 15625,
+        "n_variant": 15531,
+        "rel_lift": 0.28412981937538495,
+        "rel_low": 0.14581457237747916,
+        "rel_high": 0.4224450663732907,
+        "p_holm": 0.00022634848938995442,
+        "significant": true
+      },
+      {
+        "dim": "device",
+        "level": "desktop",
+        "label": "Desktop",
+        "mean_control": 0.03930284243771201,
+        "mean_variant": 0.04135021097046414,
+        "diff": 0.002047368532752128,
+        "se": 0.0030324081416638576,
+        "ci_low": -0.0038960422113350672,
+        "ci_high": 0.007990779276839322,
+        "p_value": 0.4994209777644567,
+        "stat": 0.6754010827827434,
+        "n_control": 8549,
+        "n_variant": 8295,
+        "rel_lift": 0.05209212376933912,
+        "rel_low": -0.0991287644782842,
+        "rel_high": 0.20331301201696242,
+        "p_holm": 0.4994209777644567,
+        "significant": false
+      },
+      {
+        "dim": "customer",
+        "level": "nuevo",
+        "label": "Clientes nuevos",
+        "mean_control": 0.0322690448635033,
+        "mean_variant": 0.039276195819890586,
+        "diff": 0.0070071509563872855,
+        "se": 0.0021845851616957494,
+        "ci_low": 0.0027254427183030063,
+        "ci_high": 0.011288859194471566,
+        "p_value": 0.001320534136839147,
+        "stat": 3.211479452480561,
+        "n_control": 14689,
+        "n_variant": 14258,
+        "rel_lift": 0.21714776455352922,
+        "rel_low": 0.08445997487163051,
+        "rel_high": 0.34983555423542795,
+        "p_holm": 0.003961602410517441,
+        "significant": true
+      },
+      {
+        "dim": "customer",
+        "level": "recurrente",
+        "label": "Clientes recurrentes",
+        "mean_control": 0.032366895097522407,
+        "mean_variant": 0.036684782608695655,
+        "diff": 0.004317887511173249,
+        "se": 0.0026448890746714766,
+        "ci_low": -0.0008659998182863147,
+        "ci_high": 0.009501774840632813,
+        "p_value": 0.10268007093425212,
+        "stat": 1.6319972242501777,
+        "n_control": 9485,
+        "n_variant": 9568,
+        "rel_lift": 0.1334044398810367,
+        "rel_low": -0.026755727284839395,
+        "rel_high": 0.2935646070469128,
+        "p_holm": 0.20536014186850424,
+        "significant": false
+      }
+    ],
+    "heterogeneity": {
+      "device": {
+        "levels": [
+          "mobile",
+          "desktop"
+        ],
+        "gap": 0.006044648723058835,
+        "z": 1.6615356928856027,
+        "p_value": 0.09660590656156733
+      },
+      "customer": {
+        "levels": [
+          "nuevo",
+          "recurrente"
+        ],
+        "gap": 0.0026892634452140365,
+        "z": 0.7839435234355308,
+        "p_value": 0.43307324989388496
+      }
+    },
+    "weekly": {
+      "metric": {
+        "key": "conversion",
+        "label": "Tasa de conversión",
+        "column": "converted",
+        "kind": "binary",
+        "unit": "pp",
+        "only_buyers": false
+      },
+      "rows": [
+        {
+          "week": 1,
+          "mean_control": 0.03179571663920923,
+          "mean_variant": 0.03945111492281304,
+          "diff": 0.007655398283603808,
+          "se": 0.0034017018260862585,
+          "ci_low": 0.000988185218330607,
+          "ci_high": 0.01432261134887701,
+          "p_value": 0.02415322394108693,
+          "stat": 2.2546831517253225,
+          "n_control": 6070,
+          "n_variant": 5830,
+          "rel_lift": 0.24076822581075186,
+          "rel_low": 0.031079193136097326,
+          "rel_high": 0.4504572584854064
+        },
+        {
+          "week": 2,
+          "mean_control": 0.030670821715597835,
+          "mean_variant": 0.03624733475479744,
+          "diff": 0.005576513039199604,
+          "se": 0.003256655362139884,
+          "ci_low": -0.0008064141806538158,
+          "ci_high": 0.011959440259053024,
+          "p_value": 0.0868712790348382,
+          "stat": 1.71213778769739,
+          "n_control": 6097,
+          "n_variant": 6097,
+          "rel_lift": 0.1818181818181817,
+          "rel_low": -0.026292552189552485,
+          "rel_high": 0.389928915825916
+        },
+        {
+          "week": 3,
+          "mean_control": 0.03424657534246575,
+          "mean_variant": 0.03822937625754527,
+          "diff": 0.003982800915079521,
+          "se": 0.0034190868667693984,
+          "ci_low": -0.0027184862038023986,
+          "ci_high": 0.01068408803396144,
+          "p_value": 0.24405138634952628,
+          "stat": 1.164919976897688,
+          "n_control": 5986,
+          "n_variant": 5964,
+          "rel_lift": 0.11629778672032201,
+          "rel_low": -0.07937979715103004,
+          "rel_high": 0.311975370591674
+        },
+        {
+          "week": 4,
+          "mean_control": 0.03255273210430161,
+          "mean_variant": 0.039090143218197135,
+          "diff": 0.006537411113895525,
+          "se": 0.003399918965312558,
+          "ci_low": -0.00012630760847177382,
+          "ci_high": 0.013201129836262824,
+          "p_value": 0.05438819157159819,
+          "stat": 1.9237319459335784,
+          "n_control": 6021,
+          "n_variant": 5935,
+          "rel_lift": 0.20082526692227018,
+          "rel_low": -0.0038800924010640313,
+          "rel_high": 0.40553062624560443
+        }
+      ],
+      "novelty": {
+        "early": {
+          "mean_control": 0.031232021040519437,
+          "mean_variant": 0.037813364634862075,
+          "diff": 0.0065813435943426375,
+          "se": 0.0023531449244490986,
+          "ci_low": 0.001969264292019178,
+          "ci_high": 0.011193422896666097,
+          "p_value": 0.0051271256496368866,
+          "stat": 2.7989362648223013,
+          "n_control": 12167,
+          "n_variant": 11927,
+          "rel_lift": 0.2107242302957023,
+          "rel_low": 0.06305273326578248,
+          "rel_high": 0.35839572732562214
+        },
+        "late": {
+          "mean_control": 0.033397184975430996,
+          "mean_variant": 0.03865871081603496,
+          "diff": 0.0052615258406039644,
+          "se": 0.0024107858626191687,
+          "ci_low": 0.000536472375432067,
+          "ci_high": 0.009986579305775862,
+          "p_value": 0.029038036562245708,
+          "stat": 2.182969766356299,
+          "n_control": 12007,
+          "n_variant": 11899,
+          "rel_lift": 0.15754399194047833,
+          "rel_low": 0.01606340102696466,
+          "rel_high": 0.29902458285399197
+        },
+        "gap": 0.001319817753738673,
+        "z": 0.39177050226404697,
+        "p_value": 0.6952277921052152
+      }
+    },
+    "decision": {
+      "verdict": "ship",
+      "label": "Lanzar",
+      "reason": "La métrica principal mejora con significancia y no se viola el guardrail."
+    },
+    "design": {
+      "baseline": 0.0323074377430297,
+      "planned_mde": 0.005,
+      "unit": "pp",
+      "n_required": 21095,
+      "n_actual": 23826,
+      "power_at_mde": 0.8455500946416687,
+      "achieved_mde": 0.0046946734206636635
+    },
+    "impact": {
+      "scope": 400000,
+      "scope_label": "visitantes por mes",
+      "orders": [
+        1050.8133406192374,
+        2371.2413050377636,
+        3691.6692694562894
+      ],
+      "revenue": [
+        55687.2138870937,
+        125662.49078426643,
+        195637.76768143912
+      ]
+    }
+  },
+  "exp2": {
+    "key": "exp2",
+    "short": "Test 2",
+    "name": "Barra de progreso hacia el envío gratis en el carrito",
+    "hypothesis": "Si el carrito muestra cuánto falta para el envío gratis, el cliente agrega productos para llegar y sube el ticket promedio, sin que caiga la tasa de compra.",
+    "n": {
+      "control": 15988,
+      "variant": 16012
+    },
+    "srm": {
+      "chi2": 0.018,
+      "p_value": 0.8932728301422118,
+      "ok": true
+    },
+    "primary": {
+      "metric": {
+        "key": "rpu",
+        "label": "Ingreso por usuario en el carrito",
+        "column": "revenue",
+        "kind": "mean",
+        "unit": "usd",
+        "only_buyers": false
+      },
+      "mean_control": 19.684841756317237,
+      "mean_variant": 20.93869785161129,
+      "diff": 1.2538560952940543,
+      "se": 0.36751142654732427,
+      "ci_low": 0.5335195764960035,
+      "ci_high": 1.9741926140921051,
+      "p_value": 0.000646280701200268,
+      "stat": 3.4117472402796047,
+      "n_control": 15988,
+      "n_variant": 16012,
+      "rel_lift": 0.0636965290763218,
+      "rel_low": 0.027103066567694758,
+      "rel_high": 0.10028999158494883
+    },
+    "guardrail": {
+      "metric": {
+        "key": "conversion",
+        "label": "Tasa de compra",
+        "column": "converted",
+        "kind": "binary",
+        "unit": "pp",
+        "only_buyers": false
+      },
+      "margin": 0.01,
+      "ok": true,
+      "conclusive": true,
+      "mean_control": 0.3780335251438579,
+      "mean_variant": 0.3789033225081189,
+      "diff": 0.0008697973642610157,
+      "se": 0.005422521782940969,
+      "ci_low": -0.009758150035687203,
+      "ci_high": 0.011497744764209235,
+      "p_value": 0.8725624702938366,
+      "stat": 0.16040446792937707,
+      "n_control": 15988,
+      "n_variant": 16012,
+      "rel_lift": 0.0023008471640974717,
+      "rel_low": -0.02581292236442207,
+      "rel_high": 0.030414616692617014
+    },
+    "secondary": [
+      {
+        "metric": {
+          "key": "aov",
+          "label": "Ticket promedio (compradores)",
+          "column": "revenue",
+          "kind": "mean",
+          "unit": "usd",
+          "only_buyers": true
+        },
+        "mean_control": 52.07168266048974,
+        "mean_variant": 55.261320257128716,
+        "diff": 3.189637596638974,
+        "se": 0.5925744670529274,
+        "ci_low": 2.028096314298074,
+        "ci_high": 4.351178878979875,
+        "p_value": 7.476138632339097e-08,
+        "stat": 5.382678083485637,
+        "n_control": 6044,
+        "n_variant": 6067,
+        "rel_lift": 0.06125474410795572,
+        "rel_low": 0.03894816166247928,
+        "rel_high": 0.08356132655343217
+      }
+    ],
+    "segments": [
+      {
+        "dim": "device",
+        "level": "mobile",
+        "label": "Mobile",
+        "mean_control": 19.815730261255183,
+        "mean_variant": 20.95150297333589,
+        "diff": 1.1357727120807084,
+        "se": 0.4574813334647286,
+        "ci_low": 0.2390733884085926,
+        "ci_high": 2.032472035752824,
+        "p_value": 0.013048236925922656,
+        "stat": 2.482664600714852,
+        "n_control": 10373,
+        "n_variant": 10426,
+        "rel_lift": 0.057316722477870743,
+        "rel_low": 0.012064828560774375,
+        "rel_high": 0.1025686163949671,
+        "p_holm": 0.03914471077776797,
+        "significant": true
+      },
+      {
+        "dim": "device",
+        "level": "desktop",
+        "label": "Desktop",
+        "mean_control": 19.443041852181654,
+        "mean_variant": 20.914797708557106,
+        "diff": 1.4717558563754523,
+        "se": 0.6170736175579246,
+        "ci_low": 0.26218246408899093,
+        "ci_high": 2.6813292486619136,
+        "p_value": 0.0170930762377519,
+        "stat": 2.3850571706499815,
+        "n_control": 5615,
+        "n_variant": 5586,
+        "rel_lift": 0.07569576137132628,
+        "rel_low": 0.013484642273686825,
+        "rel_high": 0.13790688046896574,
+        "p_holm": 0.03914471077776797,
+        "significant": true
+      },
+      {
+        "dim": "customer",
+        "level": "nuevo",
+        "label": "Clientes nuevos",
+        "mean_control": 18.115427146123466,
+        "mean_variant": 18.61258064516129,
+        "diff": 0.49715349903782524,
+        "se": 0.4257328134752209,
+        "ci_low": -0.33732019459539986,
+        "ci_high": 1.3316271926710503,
+        "p_value": 0.2429183556064363,
+        "stat": 1.1677594098974973,
+        "n_control": 9622,
+        "n_variant": 9579,
+        "rel_lift": 0.027443653137608267,
+        "rel_low": -0.01862060396779456,
+        "rel_high": 0.0735079102430111,
+        "p_holm": 0.2429183556064363,
+        "significant": false
+      },
+      {
+        "dim": "customer",
+        "level": "recurrente",
+        "label": "Clientes recurrentes",
+        "mean_control": 22.05696041470311,
+        "mean_variant": 24.402381470542515,
+        "diff": 2.345421055839406,
+        "se": 0.6569720217759129,
+        "ci_low": 1.0576570883277816,
+        "ci_high": 3.6331850233510306,
+        "p_value": 0.00035823196425023075,
+        "stat": 3.5700470919588225,
+        "n_control": 6366,
+        "n_variant": 6433,
+        "rel_lift": 0.10633473569077789,
+        "rel_low": 0.047951171351005836,
+        "rel_high": 0.16471830003054996,
+        "p_holm": 0.001432927857000923,
+        "significant": true
+      }
+    ],
+    "heterogeneity": {
+      "device": {
+        "levels": [
+          "mobile",
+          "desktop"
+        ],
+        "gap": -0.33598314429474385,
+        "z": -0.43738721395606955,
+        "p_value": 0.6618305552708921
+      },
+      "customer": {
+        "levels": [
+          "nuevo",
+          "recurrente"
+        ],
+        "gap": -1.8482675568015807,
+        "z": -2.3609346490659324,
+        "p_value": 0.01822894262520215
+      }
+    },
+    "weekly": {
+      "metric": {
+        "key": "aov",
+        "label": "Ticket promedio (compradores)",
+        "column": "revenue",
+        "kind": "mean",
+        "unit": "usd",
+        "only_buyers": true
+      },
+      "rows": [
+        {
+          "week": 1,
+          "mean_control": 51.578385590393594,
+          "mean_variant": 57.371265253693,
+          "diff": 5.792879663299402,
+          "se": 1.1803844174055282,
+          "ci_low": 3.478440903600496,
+          "ci_high": 8.107318422998308,
+          "p_value": 9.707798768273692e-07,
+          "stat": 4.907621261243085,
+          "n_control": 1499,
+          "n_variant": 1557,
+          "rel_lift": 0.11231215550837866,
+          "rel_low": 0.06743989490528667,
+          "rel_high": 0.15718441611147063
+        },
+        {
+          "week": 2,
+          "mean_control": 51.89456245824982,
+          "mean_variant": 55.77502560819462,
+          "diff": 3.880463149944795,
+          "se": 1.1897863017542083,
+          "ci_low": 1.5475990892073397,
+          "ci_high": 6.21332721068225,
+          "p_value": 0.0011205271382698384,
+          "stat": 3.261479094374747,
+          "n_control": 1497,
+          "n_variant": 1562,
+          "rel_lift": 0.07477591034834724,
+          "rel_low": 0.029821989354904245,
+          "rel_high": 0.11972983134179023
+        },
+        {
+          "week": 3,
+          "mean_control": 53.57279204107831,
+          "mean_variant": 52.98346102150538,
+          "diff": -0.5893310195729313,
+          "se": 1.1568091466215822,
+          "ci_low": -2.8575373231553227,
+          "ci_high": 1.67887528400946,
+          "p_value": 0.6104770432247201,
+          "stat": -0.5094453318371924,
+          "n_control": 1558,
+          "n_variant": 1488,
+          "rel_lift": -0.011000565718528291,
+          "rel_low": -0.053339339136258435,
+          "rel_high": 0.031338207699201856
+        },
+        {
+          "week": 4,
+          "mean_control": 51.17629530201343,
+          "mean_variant": 54.78314383561643,
+          "diff": 3.6068485336029994,
+          "se": 1.2073793339410057,
+          "ci_low": 1.2394460769370732,
+          "ci_high": 5.974250990268926,
+          "p_value": 0.0028376427483476603,
+          "stat": 2.9873366490628,
+          "n_control": 1490,
+          "n_variant": 1460,
+          "rel_lift": 0.0704788909067651,
+          "rel_low": 0.02421914422727488,
+          "rel_high": 0.11673863758625531
+        }
+      ],
+      "novelty": {
+        "early": {
+          "mean_control": 51.73636849132176,
+          "mean_variant": 56.57186598268676,
+          "diff": 4.835497491364997,
+          "se": 0.8379557981941526,
+          "ci_low": 3.1928070996333524,
+          "ci_high": 6.478187883096641,
+          "p_value": 8.2892627244744e-09,
+          "stat": 5.7705877825367375,
+          "n_control": 2996,
+          "n_variant": 3119,
+          "rel_lift": 0.09346418452574809,
+          "rel_low": 0.061713011421915175,
+          "rel_high": 0.12521535762958103
+        },
+        "late": {
+          "mean_control": 52.401276246719156,
+          "mean_variant": 53.874755766621426,
+          "diff": 1.4734795199022699,
+          "se": 0.8362017551467802,
+          "ci_low": -0.1657779721380792,
+          "ci_high": 3.112737011942619,
+          "p_value": 0.07810184713258649,
+          "stat": 1.7621100539828776,
+          "n_control": 3048,
+          "n_variant": 2948,
+          "rel_lift": 0.02811915330009781,
+          "rel_low": -0.0031636247055806884,
+          "rel_high": 0.059401931305776305
+        },
+        "gap": 3.362017971462727,
+        "z": 2.840000807035748,
+        "p_value": 0.004511341969828881
+      }
+    },
+    "decision": {
+      "verdict": "ship",
+      "label": "Lanzar",
+      "reason": "La métrica principal mejora con significancia y no se viola el guardrail."
+    },
+    "design": {
+      "baseline": 19.684841756317237,
+      "baseline_sd": 31.77907557131128,
+      "planned_mde": 1.0,
+      "unit": "usd",
+      "n_required": 15854,
+      "n_actual": 15988,
+      "achieved_mde": 0.9957791419426374
+    },
+    "robustness": {
+      "bootstrap_ci": [
+        0.5844597880437887,
+        2.0232711353322017
+      ],
+      "mann_whitney": {
+        "p_value": 0.12755272218149166,
+        "prob_superiority": 0.5042873110053624
+      },
+      "zero_share": 0.6219664748561421
+    },
+    "impact": {
+      "scope": 90000,
+      "scope_label": "usuarios que llegan al carrito por mes",
+      "orders": null,
+      "revenue": [
+        48016.76188464031,
+        112847.04857646489,
+        177677.33526828946
+      ]
+    }
+  },
+  "insights": {
+    "exp1": [
+      "La conversión pasa de 3,23% a 3,82%: +0,59 pp (IC 95%: 0,26 a 0,92 pp; p < 0,001), un 18% relativo.",
+      "En mobile el efecto es significativo (+0,81 pp, IC 0,42 a 1,20 pp) y en desktop no (+0,20 pp, IC −0,39 a 0,80 pp). Ojo: eso no prueba que los dispositivos respondan distinto, porque la prueba de diferencia da p = 0,097. Para afirmarlo haría falta un test pensado para ese segmento.",
+      "No se detecta daño en el ticket promedio (+US$ 0,29), pero con pocos compradores el IC (−US$ 2,78 a US$ 3,35) no descarta una caída mayor al margen de US$ 2,00. Conviene monitorear el ticket después del lanzamiento.",
+      "Con 400.000 visitantes por mes (supuesto), serían unos 2.371 pedidos más por mes y US$ 125.662 de ingresos (IC US$ 55.687 a US$ 195.638)."
+    ],
+    "exp2": [
+      "Cada usuario que llega al carrito deja US$ 1,25 más: de US$ 19,68 a US$ 20,94 (IC 95%: US$ 0,53 a US$ 1,97; p < 0,001).",
+      "La mejora viene del ticket, no de más compras: el ticket promedio sube US$ 3,19 (IC US$ 2,03 a US$ 4,35) y la tasa de compra no cambia de forma detectable (+0,09 pp, IC −0,98 a 1,15 pp).",
+      "El efecto sobre el ticket fue +US$ 4,84 en las semanas 1-2 y +US$ 1,47 en las semanas 3-4: decae de forma significativa (p = 0,005). Parte de la mejora es efecto novedad, así que el impacto de largo plazo será menor al promedio del test.",
+      "Los clientes recurrentes responden más: +US$ 2,35 por usuario contra +US$ 0,50 en nuevos (la diferencia es significativa, p = 0,018). Es una pista para segmentar, no una conclusión cerrada: se miraron cuatro segmentos.",
+      "Chequeo de robustez: el bootstrap (IC US$ 0,58 a US$ 2,02) confirma el resultado sin asumir normalidad. Mann-Whitney no alcanza significancia (p = 0,128), algo esperable: compara rangos, no promedios, y con 62% de ceros suele ser poco sensible a un cambio de ticket.",
+      "Con 90.000 usuarios que llegan al carrito por mes (supuesto), serían unos US$ 112.847 más por mes (IC US$ 48.017 a US$ 177.677), antes de descontar el posible decaimiento."
+    ]
+  },
+  "validation": [
+    {
+      "label": "Test 1 · conversión total",
+      "truth": 0.0062,
+      "estimate": 0.0059281032625944086,
+      "ci_low": 0.0026270333515480936,
+      "ci_high": 0.009229173173640724,
+      "covered": true,
+      "unit": "pp"
+    },
+    {
+      "label": "Test 1 · conversión en mobile",
+      "truth": 0.009,
+      "estimate": 0.008092017255810963,
+      "ci_low": 0.0041527990213106065,
+      "ci_high": 0.012031235490311319,
+      "covered": true,
+      "unit": "pp"
+    },
+    {
+      "label": "Test 1 · conversión en desktop",
+      "truth": 0.001,
+      "estimate": 0.002047368532752128,
+      "ci_low": -0.0038960422113350672,
+      "ci_high": 0.007990779276839322,
+      "covered": true,
+      "unit": "pp"
+    },
+    {
+      "label": "Test 2 · ingreso por usuario",
+      "truth": 1.0814079999999997,
+      "estimate": 1.2538560952940543,
+      "ci_low": 0.5335195764960035,
+      "ci_high": 1.9741926140921051,
+      "covered": true,
+      "unit": "usd"
+    },
+    {
+      "label": "Test 2 · ticket promedio",
+      "truth": 3.136,
+      "estimate": 3.189637596638974,
+      "ci_low": 2.028096314298074,
+      "ci_high": 4.351178878979875,
+      "covered": true,
+      "unit": "usd"
+    },
+    {
+      "label": "Test 2 · tasa de compra",
+      "truth": -0.002,
+      "estimate": 0.0008697973642610157,
+      "ci_low": -0.009758150035687203,
+      "ci_high": 0.011497744764209235,
+      "covered": true,
+      "unit": "pp"
+    }
+  ]
+}

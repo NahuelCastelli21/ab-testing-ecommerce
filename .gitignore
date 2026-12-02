@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# The simulated raw data is re-creatable from the seed.
+data/*.csv
